@@ -1,21 +1,21 @@
 # flappy-ai
 
-En Flappy Bird-AI som lär sig spela genom **neuroevolution**: neurala nätverk i form av fåglar spelar, de bästa för sina nätverk vidare och varje generation blir lite bättre för varje gång.
+A Flappy Bird AI that learns to play through **neuroevolution**: neural networks in the form of birds play the game, the best ones pass their networks on, and each generation gets a little better.
 
-## Så funkar det
+## How it works
 
-- Varje fågel styrs av ett litet neuralt nät: det får in vad fågeln ser och avgör om den ska hoppa.
-- **Fitness** = hur långt fågeln kommer. De bästa väljs, korsas och muteras till nästa generation.
-- Fitness loggas **per generation** och ritas som graf, så det syns om AI:n blir bättre.
-- `random.seed` gör att körningar kan upprepas och jämföras rättvist.
+- Each bird is controlled by a small neural network: it takes in what the bird sees and decides whether to jump.
+- **Fitness** = how far the bird gets. The best are selected, crossed over and mutated into the next generation(offspring).
+- Fitness is logged **per generation** and plotted, so you can see whether the AI improves.
+- `random.seed` makes runs reproducible and fair to compare.
 
-## Nästa steg
+## Next steps
 
-1. Byta ut `neat-python` mot en **egen evolutionsalgoritm**.
-	1. Träna samma spel med **backprop (SGD) i PyTorch** och jämföra mot evolutionen med samma mått: vem lär sig snabbast och bäst?
-2. Testa om fågeln klarar banor den inte tränats på.
+1. Replace `neat-python` with my **own evolutionary algorithm**.
+2. Train the same game with **backprop (SGD) in PyTorch** and compare it to evolution using the same metric: which learns faster and better?
+3. Test whether the bird can handle levels it was not trained on.
 
-## Kör
+## Run
 
 ```bash
 python3 -m venv .venv
